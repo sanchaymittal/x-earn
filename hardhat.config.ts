@@ -112,7 +112,7 @@ export const hardhatNetworks = {
         url:
             urlOverride ||
             process.env.OPTI_GOERLI_ETH_PROVIDER_URL ||
-            "https://optimism-goerli.infura.io/v3/7672e2bf7cbe427e8cd25b0f1dde65cf",
+            `https://optimism-goerli.infura.io/v3/${process.env.INFURA_PROJECT_ID}`,
         companionNetworks: {
             hub: "goerli",
         },
@@ -237,7 +237,7 @@ export const hardhatNetworks = {
         url:
             urlOverride ||
             process.env.ARBITRUM_GOERLI_ETH_PROVIDER_URL ||
-            "https://arbitrum-goerli.infura.io/v3/7672e2bf7cbe427e8cd25b0f1dde65cf",
+            `https://arbitrum-goerli.infura.io/v3/${process.env.INFURA_PROJECT_ID}`,
         companionNetworks: {
             hub: "goerli",
         },
